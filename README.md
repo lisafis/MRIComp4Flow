@@ -224,3 +224,4 @@ bash bash_scripts/analyze.sh \
 - The bash wrappers assume a POSIX shell and a working `conda` installation.
 - The example commands above follow the current wrapper interfaces in `bash_scripts/`.
 - You can also run the underlying Python scripts directly if you prefer not to use the wrappers.
+- You can find pretrained weights in `./pretrained_weights` folder
