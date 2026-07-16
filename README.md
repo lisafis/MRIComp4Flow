@@ -1,4 +1,6 @@
-﻿# MRIComp4Flow
+﻿license: mit
+
+# MRIComp4Flow
 
 This is the PyTorch implementation of the Practical Project 3D Brain MRI Generation by Lisa Fischer and Mykhailo Riabets
 
@@ -221,5 +223,3 @@ bash bash_scripts/analyze.sh \
 - The bash wrappers assume a POSIX shell and a working `conda` installation.
 - The example commands above follow the current wrapper interfaces in `bash_scripts/`.
 - You can also run the underlying Python scripts directly if you prefer not to use the wrappers.
-
-license: mit
