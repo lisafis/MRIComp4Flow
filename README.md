@@ -1,5 +1,6 @@
-﻿license: mit
-
+﻿---
+license: mit
+---
 # MRIComp4Flow
 
 This is the PyTorch implementation of the Practical Project 3D Brain MRI Generation by Lisa Fischer and Mykhailo Riabets
