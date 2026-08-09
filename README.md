@@ -1,13 +1,10 @@
-﻿---
-license: mit
----
 # MRIComp4Flow
 
-This is the official PyTorch implementation of the paper MRIComp4Flow: Compression of 3D Brain MRI for Training Multi-Modal Generative Models by Lisa K. Fischer, Mykhailo Riabets, Daniel Rueckert, Benedikt Wiestler, Anke Meyer-Baese and Sandeep Nagar.
+This is the official PyTorch implementation of the paper `MRIComp4Flow: Compression of 3D Brain MRI for Training Multi-Modal Generative Models' by Lisa K. Fischer, Mykhailo Riabets, Daniel Rueckert, Benedikt Wiestler, Anke Meyer-Baese, and Sandeep Nagar.`
 
-If you find our work useful, please consider to star this repository and cite our paper.
+If you find our work useful, please consider starring this repository and citing our paper.
 
-MRIComp4Flow is a PyTorch-based workflow for studying how compression affects 3D brain MRI synthesis with Wavelet Flow Matching (WFM). The repository combines offline compression, model training, sampling, and quantitative evaluation in a single reproducible pipeline.
+MRIComp4Flow is a PyTorch-based workflow for studying the effects of compression on 3D brain MRI synthesis using Wavelet Flow Matching (WFM). The repository combines offline compression, model training, sampling, and quantitative evaluation in a single reproducible pipeline.
 
 ## Project overview
 
@@ -226,7 +223,7 @@ bash bash_scripts/analyze.sh \
 - The bash wrappers assume a POSIX shell and a working `conda` installation.
 - The example commands above follow the current wrapper interfaces in `bash_scripts/`.
 - You can also run the underlying Python scripts directly if you prefer not to use the wrappers.
-- You can find pretrained weights in `./pretrained_weights` folder
+- You can find pretrained weights in the `./pretrained_weights` folder
 
 ## Citation
 
@@ -253,3 +250,6 @@ This codebase builds on WFM; please also cite:
     year={2026}
 }
 ```
+---
+license: mit
+---
