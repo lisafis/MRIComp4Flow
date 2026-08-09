@@ -228,4 +228,28 @@ bash bash_scripts/analyze.sh \
 - You can also run the underlying Python scripts directly if you prefer not to use the wrappers.
 - You can find pretrained weights in `./pretrained_weights` folder
 
-When using this codebase please cite our paper.
+## Citation
+
+If you use this code or our findings on compressed-data training, please cite our SASHIMI (MICCAI 2026 Workshop) paper:
+
+```bibtex
+@inproceedings{fischer2026mricomp4flow,
+    title     = {{MRIComp4Flow}: Compression of {3D} Brain {MRI} for Training Multi-Modal Generative Models},
+    author    = {Fischer, Lisa K. and Riabets, Mykhailo and Rueckert, Daniel and Wiestler, Benedikt and Meyer-B{\"a}se, Anke and Nagar, Sandeep},
+    booktitle = {Simulation and Synthesis in Medical Imaging (SASHIMI), held in conjunction with MICCAI 2026},
+    series    = {Lecture Notes in Computer Science},
+    publisher = {Springer, Cham},
+    year      = {2026},
+}
+```
+
+This codebase builds on WFM; please also cite:
+
+```bibtex
+@inproceedings{tur2026wfm,
+    title={WFM: 3D Wavelet Flow Matching for Ultrafast Multi-Modal MRI Synthesis},
+    author={Tur, Yalcin and Stojkovic, Mihajlo and Bagci, Ulas},
+    booktitle={Medical Imaging with Deep Learning (MIDL)},
+    year={2026}
+}
+```
