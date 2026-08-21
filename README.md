@@ -1,12 +1,13 @@
-# MRIComp4Flow
+# [MRIComp4Flow: Compression of 3D Brain MRI for Training Multi-Modal Generative Models](https://arxiv.org/abs/2608.10291)
+
+### [FULL PAPER: arxiv](https://arxiv.org/abs/2608.10291)
 
 This is the official PyTorch implementation of the paper `MRIComp4Flow: Compression of 3D Brain MRI for Training Multi-Modal Generative Models' by Lisa K. Fischer, Mykhailo Riabets, Daniel Rueckert, Benedikt Wiestler, Anke Meyer-Baese, and Sandeep Nagar.`
 
-If you find our work useful, please consider starring this repository and citing our paper.
 
 MRIComp4Flow is a PyTorch-based workflow for studying the effects of compression on 3D brain MRI synthesis using Wavelet Flow Matching (WFM). The repository combines offline compression, model training, sampling, and quantitative evaluation in a single reproducible pipeline.
 
-## Project overview
+## Project overview:
 
 The codebase supports three main stages:
 
@@ -22,7 +23,7 @@ Core components:
 - Analysis utilities: `scripts/quantify_compression.py`, `scripts/measure_slice_psnr.py`, `scripts/calculate_size.py`
 - Bash wrappers: `bash_scripts/compress.sh`, `bash_scripts/train.sh`, `bash_scripts/sample.sh`, `bash_scripts/analyze.sh`
 
-## Environment
+## Environment Setup:
 
 Create and activate the conda environment:
 
@@ -31,7 +32,7 @@ conda env create -f environment.yml
 conda activate MRIComp4Flow
 ```
 
-## Data layout
+## DataSet layout:
 
 The expected dataset structure is:
 
@@ -53,13 +54,13 @@ MRIComp4Flow/
                 └── BraTS-GLI-00000-000-t2f.nii.gz
 ```
 
-The repository is designed for BraTS 2024 glioma data from synapse (SynID: syn53708249) and assumes one patient directory per subject.
+The repository is designed for BraTS 2024 glioma data from Synapse (SynID: syn53708249) and assumes one patient directory per subject.
 
-## Compression
+## Dataset Compression:
 
 The recommended entry point is the wrapper script `bash_scripts/compress.sh`. It activates the conda environment and forwards the request to the appropriate compressor.
 
-### JPEG2000
+### 1. JPEG2000
 
 ```bash
 bash bash_scripts/compress.sh \
@@ -79,7 +80,7 @@ bash bash_scripts/compress.sh \
   --level "50 100"
 ```
 
-### JPEG-LS
+### 2. JPEG-LS
 
 ```bash
 bash bash_scripts/compress.sh \
@@ -98,7 +99,7 @@ The wrapper writes outputs under folders named `ratio_<r>/...` for JPEG2000 and 
 - `--output`: output root (the script will create `ratio_<r>/...` or `near_<n>/...` folders)
 - `--level`: for `jpeg2000` supply compression ratio(s); for `jpeg_ls` supply NEAR values (lossy_error). Multiple values are supported for jpeg2000.
 
-## Training
+## Training:
 
 Training is handled by `bash_scripts/train.sh`, which forwards arguments to `scripts/train_wfm.py`.
 
@@ -126,7 +127,7 @@ bash bash_scripts/train.sh \
 - `--wandb_entity` / `--wandb_project`: optional Weights & Biases tracking
 - `--disable_wandb`: disable wandb logging
 
-## Sampling and evaluation
+## Sampling and Evaluation:
 
 After training, generate missing contrasts with the sampling wrapper:
 
@@ -163,7 +164,7 @@ python scripts/evaluate.py \
   --output metrics_t1n.txt
 ```
 
-### Key flags (sample.sh)
+### Key flags (sample.sh):
 
 - `--mode`: `wfm` for model-based sampling or `prior` for the source-prior baseline
 - `--data_dir`: path to the validation data root
@@ -174,7 +175,7 @@ python scripts/evaluate.py \
 - `--evaluate`: run evaluation after sampling
 - `--use_mask`: restrict evaluation metrics to brain tissue regions
 
-## Analysis utilities
+## Analysis utilities:
 
 The analysis wrapper supports four tasks:
 
@@ -218,14 +219,14 @@ bash bash_scripts/analyze.sh \
 - `--levels`: compression levels for `quantify`
 - `--data_dir`: data root for `size`
 
-## Notes
+## Notes:
 
 - The bash wrappers assume a POSIX shell and a working `conda` installation.
 - The example commands above follow the current wrapper interfaces in `bash_scripts/`.
 - You can also run the underlying Python scripts directly if you prefer not to use the wrappers.
 - You can find pretrained weights in the `./pretrained_weights` folder
 
-## Citation
+## Citation:
 
 If you use this code or our findings on compressed-data training, please cite our SASHIMI (MICCAI 2026 Workshop) paper:
 
