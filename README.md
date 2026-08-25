@@ -1,6 +1,9 @@
 # [MRIComp4Flow: Compression of 3D Brain MRI for Training Multi-Modal Generative Models](https://arxiv.org/abs/2608.10291)
 
-### [FULL PAPER: arxiv](https://arxiv.org/abs/2608.10291)
+
+[![Project Page](https://img.shields.io/badge/🌐-Project%20Page-blue)](https://github.com/lisafis/MRIComp4Flow)
+[![arXiv](https://img.shields.io/badge/arXiv-2608.00976-b31b1b.svg)](https://arxiv.org/abs/2608.10291)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-LoFi--MedG-yellow)](https://huggingface.co/MRIComp4Flow/MRIComp4Flow)
 
 This is the official PyTorch implementation of the paper `MRIComp4Flow: Compression of 3D Brain MRI for Training Multi-Modal Generative Models' by Lisa K. Fischer, Mykhailo Riabets, Daniel Rueckert, Benedikt Wiestler, Anke Meyer-Baese, and Sandeep Nagar.`
 
